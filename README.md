@@ -1,21 +1,26 @@
 # Form & Field
 
-A responsive, single-page storefront for considered home and everyday goods. Built with plain HTML, CSS, and JavaScript—no build step or dependencies required.
+A responsive React storefront for considered home and everyday goods, styled with Tailwind CSS and built with Vite.
 
 ## Run locally
 
-Open `index.html` in a browser, or serve this directory with any static web server.
+```bash
+npm install
+npm run dev
+```
 
-## Included
+Create a production build with `npm run build`, then preview it with `npm run preview`.
 
-- Responsive storefront with category filters and product search
-- Product cards and quick-add actions
+## Features
+
+- React components and responsive Tailwind CSS styling
+- Product category filters and live search
 - Shopping bag with quantity controls, removal, subtotal, and `localStorage` persistence
 - Newsletter signup confirmation
-- Accessible labels, keyboard dismiss for the bag, and reduced-motion support
+- Accessible controls, reduced-motion support, and a mobile-friendly layout
 
 ## Demo checkout
 
-Checkout is a front-end demo only. To accept real orders, connect a secure backend and payment provider; do not collect or store payment details in this static page.
+Checkout is front-end demo only. To accept real orders, connect a secure backend and payment provider; do not collect or store payment details in this static frontend.
 
-Product photography is loaded from Unsplash and the display font is loaded from Google Fonts, so those assets require an internet connection.
+Product photography is loaded from Unsplash and the display font from Google Fonts, so those assets require an internet connection.
